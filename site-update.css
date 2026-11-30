@@ -289,3 +289,125 @@ html{scroll-padding-top:95px}
  .resume-choices,.resume-note{display:none!important}
  .contact-details a{color:#182a38!important;font-size:12pt}
 }
+
+/* Editorial contact finale — November 2026.
+   Retains existing typeface, wording, color scheme and download controls. */
+.section-contact {
+  background:
+    radial-gradient(ellipse 52% 85% at 96% 30%, rgba(52,82,109,.15), transparent 80%),
+    #152638;
+}
+.section-contact .contact-main{
+  grid-template-columns:minmax(0, 1.15fr) minmax(0, .85fr);
+  column-gap:clamp(42px,6.5vw,110px);
+  align-items:center;
+  padding:clamp(58px,6vw,90px) 0 clamp(58px,6.5vw,95px);
+}
+.section-contact .contact-intro{
+  position:relative;
+  border-left:1px solid rgba(155,187,209,.27);
+  padding:9px 0 8px clamp(24px,3vw,42px);
+  max-width:490px;
+}
+.section-contact .contact-intro::before{
+  content:"";
+  position:absolute;
+  top:0;left:-1px;width:2px;height:53px;
+  background:#91b3c9;
+}
+.section-contact .contact-intro p{
+  max-width:390px;
+  margin:0 0 23px;
+  font-size:16px;
+  line-height:1.75;
+}
+.contact-hello{
+  display:inline-flex;
+  align-items:center;
+  gap:20px;
+  padding:0 0 9px;
+  border-bottom:1px solid rgba(196,220,235,.73);
+  color:#e7f2f8;
+  font-size:15px;
+  font-weight:650;
+  letter-spacing:.01em;
+  text-decoration:none;
+  transition:color .2s,border-color .2s;
+}
+.contact-hello span{
+  color:#a0c1d5;
+  font-size:19px;
+  line-height:1;
+  transition:transform .2s;
+}
+.contact-hello:hover{color:#fff;border-color:#fff}
+.contact-hello:hover span{transform:translate(3px,-3px)}
+.contact-hello:focus-visible{outline:2px solid #a0c1d5;outline-offset:5px}
+.contact-interests{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:9px 10px;
+  margin-top:28px;
+  max-width:450px;
+}
+.contact-interests span{
+  display:inline-flex;
+  align-items:center;
+  min-height:31px;
+  padding:6px 11px;
+  border:1px solid rgba(144,178,202,.29);
+  border-radius:2px;
+  color:#b9cfdf;
+  font-size:11px;
+  font-weight:500;
+  letter-spacing:.01em;
+  line-height:1.5;
+}
+.contact-travel-note{
+  display:block;
+  margin-top:12px;
+  color:#a8bed0;
+  font-size:12px;
+  line-height:1.5;
+}
+.section-contact .contact-bottom{padding-top:32px}
+.section-contact .contact-actions .print-button{
+  background:transparent;
+  border:0;
+  border-bottom:1px solid rgba(151,183,207,.6);
+  padding:0 0 8px;
+  min-height:0;
+  color:#bbd1e0;
+  font-size:11px;
+  letter-spacing:.07em;
+}
+.section-contact .contact-actions .print-button:hover{
+  background:transparent;color:#fff;border-bottom-color:#fff;
+}
+@media(max-width:1100px){
+  .section-contact .contact-main{column-gap:35px}
+}
+@media(max-width:760px){
+  .section-contact .contact-main{
+    grid-template-columns:1fr;
+    row-gap:30px;
+    padding:58px 0 52px;
+  }
+  .section-contact .contact-intro{
+    max-width:100%;
+    border-left:0;
+    border-top:1px solid rgba(155,187,209,.27);
+    padding:23px 0 0;
+  }
+  .section-contact .contact-intro::before{top:-1px;left:0;width:58px;height:2px}
+  .section-contact .contact-intro p{font-size:15px;max-width:510px}
+  .contact-interests{margin-top:22px}
+  .contact-interests span{font-size:11px}
+}
+@media print{
+  .section-contact{background:#fff!important}
+  .contact-interests,.contact-hello{display:none!important}
+  .section-contact .contact-intro{border:0;padding:0}
+  .section-contact .contact-main{padding:20px 0!important}
+}
