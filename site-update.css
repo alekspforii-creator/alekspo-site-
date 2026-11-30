@@ -572,3 +572,22 @@ html{scroll-padding-top:95px}
   color:#0d2437;
   transform:none;
 }
+
+/* Semantic icons for expertise cards — November 2026.
+   Outline strokes use the existing restrained blue-grey palette. */
+.expertise-grid .card-icon svg{
+  display:block;
+  width:38px;
+  height:38px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.5;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.expertise-grid .card-icon{
+  min-height:38px;
+}
+@media (prefers-reduced-motion: reduce){
+  .expertise-grid .card-icon svg{transition:none}
+}
