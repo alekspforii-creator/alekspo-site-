@@ -13,11 +13,11 @@
   <link rel="stylesheet" href="refinements.css" />
   <link rel="stylesheet" href="design-system.css" />
   <link rel="stylesheet" href="site-update.css" />
+  <script src="resume-assets.js" defer></script>
   <script src="script.js" defer></script>
   <script src="site-update.js" defer></script>
 </head>
 <body>
-  <div class="site-development-notice" role="status"><span class="status-dot" aria-hidden="true"></span>Сайт находится в стадии разработки</div>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <a class="skip-link" href="#about">Перейти к содержанию</a>
   <header class="site-header" id="siteHeader">
@@ -47,20 +47,20 @@
           <h1 id="hero-title" class="hero-title reveal">Александр<br><em>Полковников</em><span class="title-full-stop">.</span></h1>
           <p class="hero-description reveal">Руководитель в сфере корпоративной безопасности и операционного управления. Опыт построения устойчивых процессов, защиты интересов бизнеса и реализации управленческих решений.</p>
           <div class="hero-actions reveal">
-            <div class="resume-cta"><button type="button" class="resume-download resume-download-pending" disabled aria-describedby="resume-note-top">Скачать резюме · PDF <span class="file-icon" aria-hidden="true">↓</span></button><span class="resume-note" id="resume-note-top">Кнопка будет активна позднее</span></div>
+            <div class="resume-cta" data-resume-group="hero"><div class="resume-choices"><button type="button" class="resume-download resume-download-pending" disabled data-resume-asset="resume_full.pdf" data-download-name="Полковников_Александр_Васильевич_Резюме.pdf" aria-label="Скачать полное резюме PDF">Полное резюме <span class="file-icon" aria-hidden="true">PDF ↓</span></button><button type="button" class="resume-download resume-download-pending resume-download-secondary" disabled data-resume-asset="resume_short.pdf" data-download-name="Полковников_Александр_Васильевич_Краткое_резюме.pdf" aria-label="Скачать краткое резюме PDF">Краткое резюме <span class="file-icon" aria-hidden="true">PDF ↓</span></button></div><span class="resume-note" data-resume-note>Файлы доступны после публикации</span></div>
             <a href="#experience" class="text-link">Изучить опыт <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div class="hero-visual" aria-label="Профессиональный портрет Александра Полковникова" role="img">
           <div class="portrait-rim"></div>
-          <img src="https://alekspforii-creator.github.io/alekspo-preview/alekspo_portrait_2026.webp" onerror="this.onerror=null;this.src='portrait.png'" alt="Профессиональный портрет" fetchpriority="high" />
+          <img src="resume_portrait.webp" onerror="this.onerror=null;this.src='portrait.png'" alt="Профессиональный портрет" fetchpriority="high" />
           <div class="hero-image-mask"></div>
           <div class="portrait-caption"><span class="portrait-caption-dash"></span> ПРОФЕССИОНАЛЬНЫЙ ПРОФИЛЬ</div>
         </div>
         <div class="hero-side-note" aria-hidden="true">МОСКВА · РОССИЯ</div>
       </div>
       <div class="hero-bottom shell">
-        <div class="scroll-cue"><span class="scroll-cue-line"></span><span>ЛИСТАЙТЕ ВНИЗ</span></div>
+        
         <div class="hero-index">01 <span>/</span> 06</div>
       </div>
     </section>
@@ -101,7 +101,7 @@
         <div class="section-header reveal"><span class="section-index">02 / ЭКСПЕРТИЗА</span><span class="section-header-rule"></span><span class="section-mini">ПРОФЕССИОНАЛЬНЫЕ НАПРАВЛЕНИЯ</span></div>
         <div class="expertise-heading reveal">
           <h2 class="display-heading" id="expertise-title">Компетенции,<br><span class="serif-italic">проверенные практикой.</span></h2>
-          <p>Опыт охватывает функции безопасности и задачи общего управления, включая взаимодействие с финансовыми, юридическими, техническими и административными подразделениями.</p>
+          <p>Сочетаю экспертизу в комплексной безопасности, защите активов и управлении рисками с опытом руководства филиалом международной компании. В зоне управленческой ответственности — финансово-экономические, договорные, юридические, кадровые и административные процессы, международная логистика и обеспечение устойчивости бизнеса.</p>
         </div>
         <div class="expertise-grid">
           <article class="expertise-card reveal"><span class="card-number">01</span><div class="card-icon" aria-hidden="true">↗</div><h3>Комплексная безопасность</h3><p>Экономическая, кадровая и информационная безопасность, защита активов, выявление и предупреждение рисков.</p><span class="card-rule"></span></article>
@@ -124,14 +124,14 @@
           <article class="job reveal">
             <div class="job-meta"><span class="job-date">03.2025 — н. в.</span><span class="job-dot"></span></div>
             <div class="job-content"><div class="job-heading"><div><p class="job-company">Движение Первых</p><h3>Заместитель начальника отдела экономической и кадровой безопасности</h3></div><span class="job-tag">Текущая роль</span></div>
-              <p class="job-summary">Управление направлениями экономической и кадровой безопасности, защита активов, контроль закупочных процессов и развитие внутренней нормативной базы.</p>
+              <p class="job-summary">Анализ деятельности центрального аппарата и региональных отделений, экспертиза закупочной и договорной документации, предупреждение экономических и репутационных рисков, совершенствование контрольных процедур.</p>
               <details class="job-details"><summary>Ключевые результаты <span class="details-plus" aria-hidden="true">+</span></summary><ul><li>Подготовлены и реализуются предложения по повышению эффективности ключевых процессов и коммуникаций, включая закупочную деятельность.</li><li>Оптимизированы процедуры в зоне функциональной ответственности департамента.</li><li>Проведены информационно-аналитические мероприятия по предупреждению ущерба экономическим интересам.</li></ul></details>
             </div>
           </article>
           <article class="job reveal">
             <div class="job-meta"><span class="job-date">09.2022 — 05.2024</span><span class="job-dot"></span></div>
             <div class="job-content"><div class="job-heading"><div><p class="job-company">«Рэд Винд Б.В.» · Москва</p><h3>Глава филиала</h3></div></div>
-              <p class="job-summary">Операционное руководство филиалом международного совместного предприятия: финансы, казначейство, право, логистика, контракты, HR, IT и безопасность.</p>
+              <p class="job-summary">Руководство филиалом международного совместного предприятия: бюджетирование и казначейство, договорное и юридическое сопровождение, международные поставки, логистика, персонал, IT и комплексная безопасность.</p>
               <details class="job-details"><summary>Ключевые результаты <span class="details-plus" aria-hidden="true">+</span></summary><ul><li>Обеспечены поставки компонентов, расчёты, логистика и таможенные процедуры по заключённым договорам.</li><li>Проведены реструктуризация расходов и оптимизация организационно-штатной структуры.</li><li>Создана инфраструктура для трансграничных расчётов; обеспечена устойчивость поддерживающих процессов.</li><li>Реализованные управленческие решения дали значительный положительный экономический эффект.</li></ul></details>
             </div>
           </article>
@@ -167,7 +167,7 @@
         <video id="experienceAmbientVideo" class="industry-ambient-video" autoplay loop muted playsinline preload="metadata" poster="https://alekspforii-creator.github.io/alekspo-preview/alekspo_industry_poster.jpg" aria-hidden="true">
           <source src="https://alekspforii-creator.github.io/alekspo-preview/alekspo_industry_story.mp4" type="video/mp4">
         </video>
-        <div class="industry-attribution"><strong>Энергетика и промышленность</strong> · Художественная визуализация отраслевого опыта, не документальная съёмка предприятий.</div>
+        
       </div>
     </section>
 
@@ -175,7 +175,7 @@
       <div class="shell statement-inner reveal">
         <span class="statement-symbol">“</span>
         <p>Сильные решения рождаются там, где <em>аналитика, ответственность</em> и понимание процессов работают вместе.</p>
-        <span class="statement-caption">ПРОФЕССИОНАЛЬНЫЙ ПОДХОД</span>
+        
       </div>
     </section>
 
@@ -183,7 +183,7 @@
       <div class="shell">
         <div class="section-header reveal"><span class="section-index">04 / РАЗВИТИЕ</span><span class="section-header-rule"></span><span class="section-mini">ОБРАЗОВАНИЕ И НАГРАДЫ</span></div>
         <div class="education-layout">
-          <div class="education-left reveal"><h2 class="display-heading" id="education-title">Знания как<br><span class="serif-italic">основа решений.</span></h2><p>Экономическое и юридическое образование, дополненные отраслевой и управленческой подготовкой.</p></div>
+          <div class="education-left reveal"><h2 class="display-heading" id="education-title">Знания как<br><span class="serif-italic">основа решений.</span></h2><p>Экономическое и юридическое образование, 10 программ профессионального обучения, отраслевые конференции и управленческая подготовка.</p></div>
           <div class="education-right">
             <div class="subsection-label reveal">ВЫСШЕЕ ОБРАЗОВАНИЕ</div>
             <div class="education-item reveal"><span class="education-year">2013</span><div><h3>Юриспруденция</h3><p>Академический Международный Институт</p><span class="degree">Квалификация: юрист</span></div></div>
@@ -194,17 +194,16 @@
         </div>
         <div class="recognition reveal">
           <div><span class="subsection-label">ПРИЗНАНИЕ И НАГРАДЫ</span><h3>Профессиональное<br><em>признание</em></h3></div>
-          <div class="recognition-list"><p>Благодарность Генерального директора Госкорпорации «Росатом»</p><p>Благодарственное письмо Председателя Правления «Движения Первых»</p><p>Медаль «За отличие в службе» III степени</p><p>Участие в отраслевой программе «Человек года Росатома»</p></div>
+          <div class="recognition-list"><p>Благодарность Генерального директора Госкорпорации «Росатом»</p><p>Благодарственное письмо Председателя Правления «Движения Первых»</p><p>Медаль «За отличие в службе» III степени</p><p>Участие в XII отраслевой программе «Человек года Росатома» в номинации по защите информации и активов</p></div>
         </div>
       </div>
     </section>
 
     <section class="section section-contact" id="contact" aria-labelledby="contact-title">
-      <div class="closing-portrait" aria-hidden="true"><img src="portrait.png" alt="" loading="lazy" decoding="async" /></div>
       <div class="shell contact-grid">
         <div class="contact-top reveal"><span class="section-index">05 / КОНТАКТЫ</span><span class="availability"><span class="availability-dot"></span> ПРОФЕССИОНАЛЬНОЕ ПОРТФОЛИО</span></div>
         <div class="contact-main reveal"><h2 id="contact-title">Открыт<br><em>к диалогу.</em></h2><p>Вопросы профессионального взаимодействия и предложения можно обсудить персонально.</p></div>
-        <div class="contact-bottom reveal"><div class="location"><span class="micro-label">МЕСТОПОЛОЖЕНИЕ</span><strong>Москва · Зеленоград</strong></div><div class="contact-disclaimer"><span class="micro-label">КОНТАКТНАЯ ИНФОРМАЦИЯ</span><p>Контактные данные будут добавлены после согласования открытой версии сайта.</p></div><div class="contact-actions"><div class="resume-cta"><button type="button" class="resume-download resume-download-pending" disabled aria-describedby="resume-note-bottom">Скачать резюме · PDF <span class="file-icon" aria-hidden="true">↓</span></button><span class="resume-note" id="resume-note-bottom">Кнопка будет активна позднее</span></div><button type="button" class="print-button" id="printButton">Печать страницы <span aria-hidden="true">↗</span></button></div></div>
+        <div class="contact-bottom reveal"><div class="location"><span class="micro-label">МЕСТОПОЛОЖЕНИЕ</span><strong>Москва · Зеленоград</strong></div><div class="contact-details"><span class="micro-label">КОНТАКТЫ</span><a href="tel:+79100029054">+7 (910) 002-90-54</a><a href="mailto:AlexVPolkov@yandex.ru">AlexVPolkov@yandex.ru</a></div><div class="contact-actions"><div class="resume-cta" data-resume-group="contact"><div class="resume-choices"><button type="button" class="resume-download resume-download-pending" disabled data-resume-asset="resume_full.pdf" data-download-name="Полковников_Александр_Васильевич_Резюме.pdf" aria-label="Скачать полное резюме PDF">Полное резюме <span class="file-icon" aria-hidden="true">PDF ↓</span></button><button type="button" class="resume-download resume-download-pending resume-download-secondary" disabled data-resume-asset="resume_short.pdf" data-download-name="Полковников_Александр_Васильевич_Краткое_резюме.pdf" aria-label="Скачать краткое резюме PDF">Краткое резюме <span class="file-icon" aria-hidden="true">PDF ↓</span></button></div><span class="resume-note" data-resume-note>Файлы доступны после публикации</span></div><button type="button" class="print-button" id="printButton">Печать страницы <span aria-hidden="true">↗</span></button></div></div>
       </div>
     </section>
   </main>

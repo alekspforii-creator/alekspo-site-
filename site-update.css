@@ -205,3 +205,87 @@ html { scroll-padding-top:calc(95px + var(--notice-height)); }
  .section-contact .closing-portrait{top:2%;bottom:auto;right:-15%;width:80%;height:65%;opacity:.13}
 }
 @media print{.section-contact .closing-portrait{display:none!important}}
+
+/* Portfolio update / 2026-11-30: publication-ready layout, legible type. */
+:root{--notice-height:0px}
+body{padding-top:0!important;font-size:16px}
+html{scroll-padding-top:95px}
+.site-development-notice{display:none!important}
+.site-header,.site-header.is-fixed,.scroll-progress{top:0!important}
+.hero-bottom{justify-content:flex-end}
+.hero .scroll-cue{display:none!important}
+.hero-description{font-size:16px;line-height:1.75}
+.hero-kicker{font-size:12px;letter-spacing:.11em}
+.eyebrow{font-size:11px;letter-spacing:.12em}
+.main-nav a{font-size:12px;letter-spacing:.065em}
+.brand-caption{font-size:10px;letter-spacing:.13em}
+.about-right p{font-size:16px;line-height:1.85}
+.about-right .lead-paragraph{font-size:19px;line-height:1.68}
+.expertise-heading p{font-size:16px;line-height:1.72;max-width:460px}
+.expertise-card p{font-size:14px;line-height:1.7}
+.expertise-card{min-height:345px}
+.experience-intro p{font-size:16px;line-height:1.75;max-width:345px}
+.job-summary{font-size:15px;line-height:1.82}
+.job-date{font-size:13px}
+.job-company{font-size:12px;letter-spacing:.095em}
+.job-tag{font-size:11px}
+.job-details summary{font-size:13px}
+.job-details ul{font-size:14px;line-height:1.7}
+.education-left p{font-size:15px}
+.education-item p{font-size:14px}
+.degree{font-size:13px}
+.training-list span{font-size:13px}
+.recognition-list p{font-size:15px;line-height:1.68}
+.contact-main p{font-size:16px;line-height:1.8}
+.micro-label{font-size:11px;letter-spacing:.11em}
+.section-index,.section-mini{font-size:11px}
+.resume-choices{display:flex;gap:11px;align-items:stretch;flex-wrap:wrap}
+.resume-download{font-size:12px;white-space:nowrap;gap:12px;min-height:51px}
+.resume-download .file-icon{font-size:11px;letter-spacing:0;font-weight:650}
+.resume-download-secondary{background:transparent;color:#e0eaf0;border-color:#7892a7}
+.resume-download-secondary:not(:disabled):hover{background:#ffffff12;border-color:#dbe8f0}
+.resume-note{font-size:12px;line-height:1.45}
+.hero-actions{flex-wrap:wrap;gap:18px;align-items:center}
+.hero-actions>.resume-cta{flex:0 1 auto}
+.contact-bottom{grid-template-columns:minmax(150px,.8fr) minmax(230px,1.05fr) minmax(250px,1.35fr);gap:clamp(20px,3vw,40px)}
+.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:15px}
+.contact-actions .resume-choices{gap:9px}
+.contact-actions .resume-download{font-size:11px;padding:13px 15px}
+.contact-actions .resume-download-secondary{background:transparent;color:#e0eaf0;border-color:#7892a7}
+.contact-actions .resume-download-secondary:not(:disabled):hover{background:#ffffff12}
+.contact-details{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.contact-details a{font-size:16px;font-weight:550;letter-spacing:-.015em;line-height:1.5;color:#e3edf5;text-decoration:none;overflow-wrap:anywhere;transition:color .2s}
+.contact-details a:hover{color:#9fcbe6}
+.contact-details a:focus-visible{outline:2px solid #b1d5e8;outline-offset:3px}
+.contact-bottom .location strong{font-size:14px}
+.contact-main{padding:80px 0 70px}
+.contact-main p{max-width:385px}
+@media(max-width:1100px){
+ .contact-bottom{grid-template-columns:1fr 1.2fr;row-gap:32px}
+ .contact-actions{grid-column:1/-1}
+}
+@media(max-width:760px){
+ html{scroll-padding-top:78px}
+ .hero-description{font-size:15px}
+ .hero-kicker{font-size:11px}
+ .about-right p{font-size:15px}
+ .expertise-heading p{font-size:15px}
+ .expertise-card{min-height:260px}
+ .expertise-card p{font-size:14px}
+ .experience-intro p,.job-summary{font-size:15px}
+ .job-details ul{font-size:14px}
+ .resume-choices{gap:9px}
+ .resume-download{font-size:11px;min-height:48px}
+ .contact-bottom{grid-template-columns:1fr;gap:25px}
+ .contact-actions{grid-column:auto}
+ .contact-details a{font-size:16px}
+}
+@media(max-width:415px){
+ .hero-actions{align-items:flex-start}
+ .resume-choices{flex-direction:column;align-items:flex-start}
+ .resume-download,.contact-actions .resume-download{width:auto;min-width:195px;font-size:11px}
+}
+@media print{
+ .resume-choices,.resume-note{display:none!important}
+ .contact-details a{color:#182a38!important;font-size:12pt}
+}
