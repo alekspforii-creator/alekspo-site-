@@ -556,3 +556,19 @@ html{scroll-padding-top:95px}
   .section-contact .contact-hello{display:none!important}
   .section-contact .contact-bottom .contact-phone{color:#193248!important}
 }
+
+/* Ensure text contrast on the primary email button despite legacy link-span rules. */
+.section-contact .contact-hello > span:first-child{
+  color:#173044;
+  font-size:15px;
+  line-height:1.3;
+  font-weight:700;
+  letter-spacing:.015em;
+  transform:none;
+  transition:none;
+}
+.section-contact .contact-hello:hover > span:first-child,
+.section-contact .contact-hello:focus-visible > span:first-child{
+  color:#0d2437;
+  transform:none;
+}
